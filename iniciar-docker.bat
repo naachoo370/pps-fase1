@@ -58,7 +58,7 @@ docker compose exec laravel.test php artisan storage:link
 
 echo.
 echo ========================================================
-echo   ¡TODO LISTO! 🚀
+echo   ¡TODO LISTO!
 echo   Puedes acceder a la tienda en: http://localhost:8080
 echo   Cliente de la API común: http://localhost:8080/cliente/index.html
 echo ========================================================

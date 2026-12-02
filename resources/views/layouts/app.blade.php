@@ -307,7 +307,7 @@
             const icon = toast.querySelector('.toast-icon');
             const text = toast.querySelector('.toast-text');
             text.innerText = mensaje.toUpperCase();
-            icon.innerText = tipo === 'success' ? '✓' : '✕';
+            icon.innerText = tipo === 'success' ? 'OK' : 'X';
             toast.className = 'toast' + (tipo === 'error' ? ' error' : '');
             toast.classList.add('show');
             setTimeout(() => toast.classList.remove('show'), 4000);

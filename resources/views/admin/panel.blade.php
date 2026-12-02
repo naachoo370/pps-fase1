@@ -256,7 +256,6 @@
 </div>
 <div class="modulos-grid reveal scanlines">
     <a href="{{ route('admin.pedidos') }}" class="modulo-link">
-        <div class="modulo-icon">📦</div>
         <span class="modulo-tag">SISTEMA_LOG</span>
         <span class="modulo-nombre">LOGÍSTICA</span>
         <div class="modulo-desc-wrapper">
@@ -264,7 +263,6 @@
         </div>
     </a>
     <a href="{{ route('admin.stock') }}" class="modulo-link">
-        <div class="modulo-icon">📁</div>
         <span class="modulo-tag">INV_CONTROL</span>
         <span class="modulo-nombre">INVENTARIO</span>
         <div class="modulo-desc-wrapper">
@@ -272,7 +270,6 @@
         </div>
     </a>
     <a href="{{ route('admin.usuarios') }}" class="modulo-link">
-        <div class="modulo-icon">👥</div>
         <span class="modulo-tag">CRM_CLIENTS</span>
         <span class="modulo-nombre">CRM</span>
         <div class="modulo-desc-wrapper">
@@ -282,7 +279,7 @@
 </div>
 <div class="admin-section-header reveal">
     <span class="admin-section-title">ÚLTIMAS TRANSACCIONES</span>
-    <a href="{{ route('admin.pedidos') }}" class="admin-section-link">VER HISTORIAL COMPLETO ↗</a>
+    <a href="{{ route('admin.pedidos') }}" class="admin-section-link">VER HISTORIAL COMPLETO</a>
 </div>
 <div style="border: 2px solid var(--borde); background: rgba(250, 246, 237, 0.5); overflow: hidden;" class="reveal">
     <table class="admin-table">

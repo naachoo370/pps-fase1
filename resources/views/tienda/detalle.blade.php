@@ -69,9 +69,9 @@
             </div>
             @endauth
             <div style="margin-top: 4rem; font-family: 'EB Garamond', serif; font-size: 1rem; color: var(--texto-secundario); line-height: 1.8; border: 1px dashed var(--borde); padding: 1.5rem; background: var(--blanco-roto);">
-                <p>❦ Envío estándar gratuito en pedidos superiores a 100€.</p>
-                <p>❦ Devoluciones disponibles durante 14 días naturales.</p>
-                <p>❦ Calidad superior garantizada por Maktub.</p>
+                <p>Envío estándar gratuito en pedidos superiores a 100€.</p>
+                <p>Devoluciones disponibles durante 14 días naturales.</p>
+                <p>Calidad superior garantizada por Maktub.</p>
             </div>
         </div>
     </div>

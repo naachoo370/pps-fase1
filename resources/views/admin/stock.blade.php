@@ -309,11 +309,11 @@
         <h1 class="admin-section-title">CONTROL DE INVENTARIO</h1>
         <p class="title-section" style="margin-top: 0.25rem;">EXISTENCIAS POR PRODUCTO Y TALLA</p>
     </div>
-    <a href="{{ route('admin.panel') }}" class="btn">← PANEL</a>
+    <a href="{{ route('admin.panel') }}" class="btn">PANEL</a>
 </div>
 @if(session('exito'))
     <div style="border: 1px solid var(--borde); padding: 1rem; margin-bottom: 2rem; color: var(--acento-secundario); font-family: 'EB Garamond', serif;">
-        [✓] {{ session('exito') }}
+        {{ session('exito') }}
     </div>
 @endif
 <form action="{{ route('admin.stock') }}" method="GET" class="filtros-bar reveal" style="background: rgba(212, 197, 176, 0.4); border: 2px solid var(--borde);">
@@ -393,7 +393,7 @@
                                 </div>
                                 <button type="submit" class="btn-save-stock" title="Guardar stock" onclick="return confirm('¿Guardar stock ' + this.form.querySelector('input[name=\'cantidad\']').value + ' unidades?')">
                                     @if($isSavedSim)
-                                        <span style="color:var(--acento-secundario)">✓</span>
+
                                     @else
                                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
                                     @endif
@@ -404,7 +404,7 @@
                             @endif
                         </div>
                         @empty
-                            <span class="sin-variantes">❦ Sin variantes disponibles</span>
+                            <span class="sin-variantes">Sin variantes disponibles</span>
                         @endforelse
                     </div>
                 </td>

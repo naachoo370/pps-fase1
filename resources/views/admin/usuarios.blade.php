@@ -120,7 +120,7 @@
         <h1 class="admin-section-title">ADMINISTRACIÓN CRM</h1>
         <p class="title-section" style="margin-top: 0.25rem;">PERFILES, PERMISOS Y COMUNIDAD</p>
     </div>
-    <a href="{{ route('admin.panel') }}" class="btn">← PANEL</a>
+    <a href="{{ route('admin.panel') }}" class="btn">PANEL</a>
 </div>
 <form action="{{ route('admin.usuarios') }}" method="GET" class="filtros-bar reveal">
     <div class="filtro-grupo">

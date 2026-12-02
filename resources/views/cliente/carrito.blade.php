@@ -144,18 +144,18 @@
     <h1 class="page-title">CARRITO_</h1>
     @if(session('exito'))
         <div style="border:1px dashed #10b981; padding:1rem; color:#10b981; margin-bottom:2rem; font-family:'EB Garamond',serif; text-align:center;">
-            ✓ {{ session('exito') }}
+            {{ session('exito') }}
         </div>
     @endif
     @if(session('error'))
         <div style="border:1px dashed var(--rojo); padding:1rem; color:var(--rojo); margin-bottom:2rem; font-family:'EB Garamond',serif; text-align:center;">
-            ✕ {{ session('error') }}
+            {{ session('error') }}
         </div>
     @endif
     @if($items_carrito->isEmpty())
         <div class="carrito-vacio">
             <p>CARRITO VACÍO</p>
-            <a href="{{ route('cliente.novedades') }}" class="btn">VER NOVEDADES →</a>
+            <a href="{{ route('cliente.novedades') }}" class="btn">VER NOVEDADES</a>
         </div>
     @else
         <div class="carrito-layout">
@@ -175,7 +175,7 @@
                     </div>
                     <form action="{{ route('cliente.carrito.eliminar', $item->id) }}" method="POST">
                         @csrf @method('DELETE')
-                        <button type="submit" class="btn-del">✕ QUITAR</button>
+                        <button type="submit" class="btn-del">QUITAR</button>
                     </form>
                 </div>
                 @endforeach
@@ -192,7 +192,7 @@
                             </div>
                             <form action="{{ route('cliente.carrito.descuento.eliminar') }}" method="POST">
                                 @csrf @method('DELETE')
-                                <button type="submit" style="background: none; border: none; color: #1b4d3e; cursor: pointer; font-size: 1.5rem;">✕</button>
+                                <button type="submit" style="background: none; border: none; color: #1b4d3e; cursor: pointer; font-size: 1.5rem;">X</button>
                             </form>
                         </div>
                     @else
@@ -244,7 +244,7 @@
                     <input type="hidden" name="direccion_envio" value="{{ auth()->user()->address ?? 'Domicilio registrado por defecto' }}">
                     <button type="submit" class="btn-pagar">TRAMITAR PEDIDO</button>
                     <div style="margin-top: 2rem; text-align: center; border: 1px dashed var(--borde); padding: 1.25rem; font-family: 'EB Garamond', serif; font-size: 0.9rem; color: var(--texto-secundario);">
-                        <span>❧ Transacción protegida por cifrado de seguridad oficial</span>
+                        <span>Transacción protegida por cifrado de seguridad oficial</span>
                     </div>
                 </form>
             </div>

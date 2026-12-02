@@ -14,7 +14,7 @@
         <div style="padding:2.5rem 2rem 2rem;">
             @if(session('mensaje_sesion'))
                 <div style="border:1px dashed var(--acento-secundario); padding:1rem; margin-bottom:1.5rem; color:var(--acento-secundario); font-family:'EB Garamond',serif; text-align:center;">
-                    ✓ {{ session('mensaje_sesion') }}
+                    {{ session('mensaje_sesion') }}
                 </div>
             @endif
             <form action="{{ route('login.procesar') }}" method="POST">
@@ -45,7 +45,7 @@
                     <label for="recuerdame" style="margin:0; font-family:'EB Garamond',serif; color:var(--texto-secundario); cursor:pointer;">Recuérdame</label>
                 </div>
                 <button type="submit" class="btn-primary" style="width:100%; padding:1.25rem; font-size:1.1rem; border-radius:50px; cursor:pointer; border:none;">
-                    ENTRAR A LA TIENDA →
+                    ENTRAR A LA TIENDA
                 </button>
             </form>
         </div>

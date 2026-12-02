@@ -252,7 +252,6 @@
                 <li class="nav-item">
                     <a href="{{ route('inicio') }}" class="nav-link {{ request()->routeIs('inicio') ? 'active' : '' }}" @click="openMobile = false">INICIO</a>
                 </li>
-                <span class="nav-divider">❧</span>
                 <li class="nav-item" x-data="{ showDrop: false }" @click.outside="showDrop = false">
                     <a href="{{ route('productos.index', ['genero' => 'hombre']) }}" class="nav-link" @click="openMobile = false">HOMBRE</a>
                     <div class="dropdown-menu" @click="showDrop = !showDrop">
@@ -263,7 +262,6 @@
                         <a href="{{ route('productos.index', ['genero' => 'hombre', 'categoria' => 'abrigos']) }}" class="dropdown-link" @click="openMobile = false">ABRIGOS</a>
                     </div>
                 </li>
-                <span class="nav-divider">❧</span>
                 <li class="nav-item" x-data="{ showDrop: false }" @click.outside="showDrop = false">
                     <a href="{{ route('productos.index', ['genero' => 'mujer']) }}" class="nav-link" @click="openMobile = false">MUJER</a>
                     <div class="dropdown-menu">
@@ -276,12 +274,9 @@
                 </li>
                 @auth
                     @if(auth()->user()->role === 'admin')
-                        <span class="nav-divider">❧</span>
                         <li class="nav-item"><a href="{{ route('admin.panel') }}" class="nav-link {{ request()->routeIs('admin.panel') ? 'active' : '' }}" @click="openMobile = false">ADMIN</a></li>
                     @endif
-                    <span class="nav-divider">❧</span>
                     <li class="nav-item"><a href="{{ route('cliente.mis-compras') }}" class="nav-link" @click="openMobile = false">COMPRAS</a></li>
-                    <span class="nav-divider">❧</span>
                     <li class="nav-item">
                         <form action="{{ route('logout') }}" method="POST" style="margin:0;">
                             @csrf

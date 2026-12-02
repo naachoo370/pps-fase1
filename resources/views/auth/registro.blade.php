@@ -71,7 +71,7 @@
                     </div>
                 </div>
                 <button type="submit" class="btn-primary" style="width:100%; padding:1.25rem; font-size:1.1rem; margin-top:1.5rem; border-radius:50px; cursor:pointer; border:none;">
-                    CREAR CUENTA GRATIS →
+                    CREAR CUENTA GRATIS
                 </button>
             </form>
         </div>

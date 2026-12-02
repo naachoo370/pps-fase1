@@ -10,7 +10,7 @@
 >
     <div class="promo-card-vintage" @click.away="showPromo = false">
         {{-- Botón para cerrar el modal cambiando la variable de Alpine.js a false --}}
-        <button @click="showPromo = false" class="close-btn-vintage" aria-label="Cerrar ventana promocional">✕</button>
+        <button @click="showPromo = false" class="close-btn-vintage" aria-label="Cerrar ventana promocional">X</button>
         <div class="promo-grid">
             <div class="promo-image-wall">
                 <img src="{{ asset('images/maktub_hero.jpg') }}"
@@ -20,7 +20,7 @@
             </div>
             <div class="promo-body-vintage">
                 <div class="promo-header-editorial">
-                    <span class="editorial-tag">❦ INVITACIÓN EXCLUSIVA</span>
+                    <span class="editorial-tag">INVITACIÓN EXCLUSIVA</span>
                     <h2 class="promo-title">Bienvenido a la<br>Familia.</h2>
                 </div>
                 <p class="promo-text-vintage">

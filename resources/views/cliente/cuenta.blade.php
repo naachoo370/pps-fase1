@@ -72,7 +72,7 @@
     <h1 class="page-title">CONFIGURACIÓN_DE_CUENTA</h1>
     @if(session('exito'))
         <div style="border: 1px dashed var(--acento); padding: 1rem; margin-bottom: 2rem; color: var(--acento); font-family: 'EB Garamond'; font-weight: 700;">
-            ✓ {{ session('exito') }}
+            {{ session('exito') }}
         </div>
     @endif
     {{-- Este formulario permite al usuario actualizar su información y subir una nueva foto de perfil --}}

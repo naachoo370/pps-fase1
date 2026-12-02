@@ -42,16 +42,16 @@
         <div class="title-serif" style="font-size: 1.5rem; color: var(--texto-principal);">PROCESANDO {{ $metodo }}...</div>
         <p class="text-muted" style="font-size: 0.8rem; margin-top: 0.5rem;">Validando transacción con su entidad bancaria.</p>
     </div>
-    <div class="status-badge">✓ TRANSACCIÓN ENCRIPTADA (AES-256)</div>
+    <div class="status-badge">TRANSACCIÓN ENCRIPTADA (AES-256)</div>
     @if ($errors->any())
         <div style="background: rgba(230, 57, 70, 0.06); border: 1px solid var(--rojo); padding: 1rem; margin-bottom: 2rem; color: var(--rojo); font-family: 'EB Garamond', serif; font-size: 0.75rem;">
             @foreach ($errors->all() as $error)
-                <div>✕ {{ $error }}</div>
+                <div>{{ $error }}</div>
             @endforeach
         </div>
     @endif
     <div class="method-title">
-        <span>@if($metodo == 'TARJETA')💳 @elseif($metodo == 'BIZUM')📱 @else🅿️ @endif PAGO CON {{ $metodo }}</span>
+        <span>PAGO CON {{ $metodo }}</span>
     </div>
     <form x-on:submit.prevent="loading = true; setTimeout(() => $el.submit(), 2500)" action="{{ route('cliente.pagar') }}" method="POST">
         @csrf

@@ -126,11 +126,11 @@
         <h1 class="admin-section-title">GESTIÓN DE PEDIDOS</h1>
         <p class="title-section" style="margin-top: 0.25rem;">CONTROL DE EXPEDICIONES Y ESTADOS</p>
     </div>
-    <a href="{{ route('admin.panel') }}" class="btn">← PANEL</a>
+    <a href="{{ route('admin.panel') }}" class="btn">PANEL</a>
 </div>
 @if(session('exito'))
     <div style="border: 1px solid var(--borde); padding: 1rem; margin-bottom: 2rem; color: #10b981; font-family: 'EB Garamond', serif; font-variant: small-caps;">
-        [✓] {{ session('exito') }}
+        {{ session('exito') }}
     </div>
 @endif
 <form action="{{ route('admin.pedidos') }}" method="GET" class="filtros-bar reveal">

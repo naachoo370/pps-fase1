@@ -61,7 +61,7 @@
     @if($pedidos->isEmpty())
         <div style="border: 1px solid var(--gris-borde); padding: 5rem; text-align: center;">
             <p style="font-family:'EB Garamond', serif; color:#666;">TODAVÍA NO HAS REALIZADO NINGÚN PEDIDO</p>
-            <a href="{{ route('cliente.novedades') }}" class="btn" style="margin-top: 2rem;">IR A COMPRAR →</a>
+            <a href="{{ route('cliente.novedades') }}" class="btn" style="margin-top: 2rem;">IR A COMPRAR</a>
         </div>
     @else
         {{-- Listamos todas las compras del usuario; al hacer clic se despliega el detalle --}}
@@ -75,7 +75,7 @@
                     </div>
                     <div style="display: flex; align-items: center; gap: 2rem;">
                         <div class="pedido-price">{{ number_format($pedido->total_amount, 2, ',', '.') }} €</div>
-                        <span style="font-family: 'EB Garamond', serif; font-size: 1.2rem; transform: rotate(0deg); transition: transform 0.3s;" :style="openPedido === {{ $pedido->id }} ? 'transform: rotate(180deg)' : ''">↓</span>
+                        <span style="font-family: 'EB Garamond', serif; font-size: 1.2rem; transform: rotate(0deg); transition: transform 0.3s;" :style="openPedido === {{ $pedido->id }} ? 'transform: rotate(180deg)' : ''"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
                     </div>
                 </button>
                 {{-- Esta sección contiene la factura detallada que se muestra u oculta con Alpine.js --}}
@@ -148,7 +148,7 @@
                             </div>
                         </div>
                         <a href="javascript:window.print()" class="btn-download">
-                            ❧ IMPRIMIR REGISTRO OFICIAL
+                            IMPRIMIR REGISTRO OFICIAL
                         </a>
                     </div>
                 </div>

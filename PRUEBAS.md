@@ -1,4 +1,4 @@
-# 🧪 PRUEBAS — API común de Maktub
+# PRUEBAS — API común de Maktub
 
 Plan de pruebas de la API común y resultados obtenidos. Proyecto de **Rafa, Nacho,
 Víctor, Darío y Daniel**.

@@ -52,7 +52,7 @@ Write-Host "`nCreando enlace de almacenamiento para imágenes..." -ForegroundCol
 docker compose exec laravel.test php artisan storage:link
 
 Write-Host "`n========================================================" -ForegroundColor Green
-Write-Host "   ¡TODO LISTO! 🚀" -ForegroundColor Green
+Write-Host "   ¡TODO LISTO!" -ForegroundColor Green
 Write-Host "   La tienda y el cliente API están disponibles en: http://localhost:8080" -ForegroundColor Green
 Write-Host "   Cliente de la API común: http://localhost:8080/cliente/index.html" -ForegroundColor Green
 Write-Host "========================================================`n" -ForegroundColor Green
